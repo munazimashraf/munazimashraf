@@ -74,7 +74,7 @@
         font-size="16"
         font-weight="bold"
         fill="#c9d1d9"
-    >2026</text>
+    >2027</text>
 
     <text
         x="72"
@@ -99,7 +99,7 @@
         font-size="13"
         fill="#8b949e"
         text-anchor="end"
-    >257 contributions in the last year</text>
+    >258 contributions in the last year</text>
 
         <text
             x="24"
@@ -6127,9 +6127,9 @@
                     width="12"
                     height="12"
                     rx="2"
-                    fill="#161b22"
+                    fill="#0e4429"
                 >
-                    <title>No contributions on 2026-12-31</title>
+                    <title>1 contribution on 2026-12-31</title>
                 </rect>
             </g>
             
